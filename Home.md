@@ -1,6 +1,9 @@
 # PESLite
 
-Open-source, lightweight, multirate, and extensible power electronics simulator in Python.
+PESLite is an open-source, lightweight, multirate, and extensible power electronics simulator in
+Python. It is designed for time-domain studies of power-electronic converters and converter-based
+systems, combining switching and averaged models, digital control timing, event-driven operation
+and flexible numerical integration across multiple time scales.
 
 > This wiki documents the current development version on the `main` branch. For released
 > versions and changes, see [GitHub Releases](https://github.com/lonaparte/PESLite/releases) and
@@ -43,12 +46,20 @@ peslite case.pes
 
 See [Getting Started](Getting-Started) to create a case and inspect its results.
 
-## Guides available now
+## Documentation
 
 - [Getting Started](Getting-Started)
+- [Simulation Files](Simulation-Files)
 - [Converter and Bridge Models](Converter-and-Bridge-Models)
+- [Control and PWM Timing](Control-and-PWM-Timing)
+- [Solvers](Solvers)
 - [Multirate Simulation](Multirate-Simulation)
+- [Events and Restart](Events-and-Restart)
+- [Output and Results](Output-and-Results)
 - [C++ Export](Cpp-Export)
+- [Extending PESLite](Extending-PESLite)
+- [Architecture](Architecture)
+- [CLI Reference](CLI-Reference)
 
 ## Project links
 
