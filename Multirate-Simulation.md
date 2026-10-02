@@ -1,3 +1,5 @@
+<!-- Generated from PESLite/docs; do not edit this Wiki page directly. -->
+
 # Multirate Simulation
 
 Multirate integration lets named subsystems advance on a step different from the system step. It is

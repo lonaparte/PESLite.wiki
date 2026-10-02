@@ -1,3 +1,5 @@
+<!-- Generated from PESLite/docs; do not edit this Wiki page directly. -->
+
 # Getting Started
 
 This guide installs PESLite, runs a bundled case, explains the output directory and turns a
@@ -170,4 +172,4 @@ load their final CSV data when accessed.
 - Compare model fidelity and timing in [Converter and Bridge Models](Converter-and-Bridge-Models).
 - Split fast and slow states with [Multirate Simulation](Multirate-Simulation).
 - Generate a standalone simulator with [C++ Export](Cpp-Export).
-- Browse the annotated [example files](https://github.com/lonaparte/PESLite/tree/main/examples).
+- Choose and adapt a bundled case from [Examples](Examples).

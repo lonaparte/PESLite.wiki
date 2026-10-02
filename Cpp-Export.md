@@ -1,3 +1,5 @@
+<!-- Generated from PESLite/docs; do not edit this Wiki page directly. -->
+
 # C++ Export
 
 PESLite can turn a resolved simulation into a standalone, parameter-specialized C++17 program. The

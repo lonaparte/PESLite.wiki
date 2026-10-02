@@ -1,31 +1,33 @@
+<!-- Generated from PESLite/docs; do not edit this Wiki page directly. -->
+
 ## PESLite
 
-- [[Home]]
-- [[Getting Started]]
-- [[Simulation Files]]
+- [Home](Home)
+- [Getting Started](Getting-Started)
+- [Simulation Files](Simulation-Files)
 
 ## Simulation
 
-- [[Converter and Bridge Models]]
-- [[Control and PWM Timing]]
-- [[Solvers]]
-- [[Multirate Simulation]]
-- [[Events and Restart]]
-- [[Output and Results]]
+- [Converter and Bridge Models](Converter-and-Bridge-Models)
+- [Control and PWM Timing](Control-and-PWM-Timing)
+- [Solvers](Solvers)
+- [Multirate Simulation](Multirate-Simulation)
+- [Events and Restart](Events-and-Restart)
+- [Output and Results](Output-and-Results)
 
 ## Advanced
 
-- [[C++ Export|Cpp Export]]
-- [[Extending PESLite]]
-- [[Architecture]]
+- [C++ Export](Cpp-Export)
+- [Extending PESLite](Extending-PESLite)
+- [Architecture](Architecture)
 
 ## Reference
 
-- [[CLI Reference]]
+- [CLI Reference](CLI-Reference)
+- [Examples](Examples)
+- [FAQ](FAQ)
 
 ---
-
-[Examples](https://github.com/lonaparte/PESLite/tree/main/examples)
 
 [GitHub Repository](https://github.com/lonaparte/PESLite)
 

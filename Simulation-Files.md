@@ -1,3 +1,5 @@
+<!-- Generated from PESLite/docs; do not edit this Wiki page directly. -->
+
 # Simulation Files
 
 PESLite simulations are YAML mappings. `.pes` is the conventional extension, but any text-file

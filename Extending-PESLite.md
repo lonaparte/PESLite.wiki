@@ -1,3 +1,5 @@
+<!-- Generated from PESLite/docs; do not edit this Wiki page directly. -->
+
 # Extending PESLite
 
 PESLite uses registries and small typed protocols for custom control loops, circuit elements and

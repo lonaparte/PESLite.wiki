@@ -1,3 +1,5 @@
+<!-- Generated from PESLite/docs; do not edit this Wiki page directly. -->
+
 # Solvers
 
 PESLite integrates every interval up to the next exact boundary: an event, output point, sampled

@@ -1,3 +1,5 @@
+<!-- Generated from PESLite/docs; do not edit this Wiki page directly. -->
+
 # Output and Results
 
 PESLite streams enabled histories directly to a run directory and returns a lightweight

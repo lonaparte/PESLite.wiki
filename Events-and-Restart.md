@@ -1,3 +1,5 @@
+<!-- Generated from PESLite/docs; do not edit this Wiki page directly. -->
+
 # Events and Restart
 
 Events describe model changes at absolute simulation times. Restart loads named state from a saved

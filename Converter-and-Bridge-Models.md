@@ -1,3 +1,5 @@
+<!-- Generated from PESLite/docs; do not edit this Wiki page directly. -->
+
 # Converter and Bridge Models
 
 Every converter chooses its own bridge model. The network connection and external bridge ports stay

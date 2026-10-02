@@ -1,3 +1,5 @@
+<!-- Generated from PESLite/docs; do not edit this Wiki page directly. -->
+
 # Control and PWM Timing
 
 Switching and PWM-period averaging share one sampled-data timing model. Ideal averaging replaces

@@ -1,3 +1,5 @@
+<!-- Generated from PESLite/docs; do not edit this Wiki page directly. -->
+
 # Architecture
 
 PESLite separates physical components, controller logic, system assembly and numerical execution.
