@@ -51,6 +51,7 @@ See [Getting Started](Getting-Started) to create a case and inspect its results.
 ## Documentation
 
 - [Getting Started](Getting-Started)
+- [Project Workspace](Project-Workspace)
 - [Simulation Files](Simulation-Files)
 - [Converter and Bridge Models](Converter-and-Bridge-Models)
 - [Control and PWM Timing](Control-and-PWM-Timing)

@@ -4,6 +4,7 @@
 
 - [Home](Home)
 - [Getting Started](Getting-Started)
+- [Project Workspace](Project-Workspace)
 - [Simulation Files](Simulation-Files)
 
 ## Simulation
