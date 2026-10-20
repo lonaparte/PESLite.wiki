@@ -60,6 +60,7 @@ See [Getting Started](Getting-Started) to create a case and inspect its results.
 - [Events and Restart](Events-and-Restart)
 - [Output and Results](Output-and-Results)
 - [C++ Export](Cpp-Export)
+- [Imperix ELF Export (Experimental)](Imperix-Export)
 - [Extending PESLite](Extending-PESLite)
 - [Architecture](Architecture)
 - [CLI Reference](CLI-Reference)

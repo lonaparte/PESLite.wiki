@@ -19,6 +19,7 @@
 ## Advanced
 
 - [C++ Export](Cpp-Export)
+- [Imperix Export](Imperix-Export)
 - [Extending PESLite](Extending-PESLite)
 - [Architecture](Architecture)
 
