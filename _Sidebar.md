@@ -18,6 +18,7 @@
 
 ## Advanced
 
+- [Small-Signal Stability Analysis](Small-Signal-Analysis)
 - [C++ Export](Cpp-Export)
 - [Imperix Export](Imperix-Export)
 - [Extending PESLite](Extending-PESLite)

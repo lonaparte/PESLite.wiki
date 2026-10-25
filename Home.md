@@ -59,6 +59,7 @@ See [Getting Started](Getting-Started) to create a case and inspect its results.
 - [Multirate Simulation](Multirate-Simulation)
 - [Events and Restart](Events-and-Restart)
 - [Output and Results](Output-and-Results)
+- [Small-Signal Stability Analysis](Small-Signal-Analysis)
 - [C++ Export](Cpp-Export)
 - [Imperix ELF Export (Experimental)](Imperix-Export)
 - [Extending PESLite](Extending-PESLite)
