@@ -18,8 +18,8 @@
 
 - [Passive Network Components](Passive-Network-Components)
 - [Electrical Sources](Electrical-Sources)
-- [Voltage-Source Converters](Voltage-Source-Converters)
 - [Bridge and PWM](Bridge-and-PWM)
+- [Voltage-Source Converters](Voltage-Source-Converters)
 - [DC converters and WPT](DC-Converters-and-WPT)
 
 ## Advanced
