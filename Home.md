@@ -64,7 +64,7 @@ See [Getting Started](Getting-Started) to create a case and inspect its results.
 - [Electrical Sources](Electrical-Sources)
 - [Voltage-Source Converters](Voltage-Source-Converters)
 - [Bridge and PWM](Bridge-and-PWM)
-- [DC Converters and Wireless Power Transfer](DC-Converters-and-WPT)
+- [DC converters and WPT](DC-Converters-and-WPT)
 - [Architecture](Architecture)
 - [Plotting](Plotting)
 - [Online Stability Analysis](Online-Stability-Analysis)

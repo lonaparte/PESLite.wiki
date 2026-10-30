@@ -17,7 +17,7 @@
 - [Electrical Sources](Electrical-Sources)
 - [Voltage-Source Converters](Voltage-Source-Converters)
 - [Bridge and PWM](Bridge-and-PWM)
-- [DC Converters and Wireless Power Transfer](DC-Converters-and-WPT)
+- [DC converters and WPT](DC-Converters-and-WPT)
 
 ## Advanced
 
