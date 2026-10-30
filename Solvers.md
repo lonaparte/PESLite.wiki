@@ -49,7 +49,7 @@ benefit.
 ## Command presets
 
 The bridge/solver presets are listed in
-[Converter and Bridge Models](Converter-and-Bridge-Models#command-presets). Explicit `--set`
+[Bridge and PWM](Bridge-and-PWM#command-presets). Explicit `--set`
 values for solver type or method take priority over them.
 
 ## Multirate integration

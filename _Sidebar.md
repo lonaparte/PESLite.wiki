@@ -9,20 +9,24 @@
 
 ## Simulation
 
-- [Converter and Bridge Models](Converter-and-Bridge-Models)
-- [Control and PWM Timing](Control-and-PWM-Timing)
+- [Events Timeline](Events-Timeline)
+- [Output and Results](Output-and-Results)
 - [Solvers](Solvers)
 - [Multirate Simulation](Multirate-Simulation)
-- [Events and Restart](Events-and-Restart)
-- [Output and Results](Output-and-Results)
+- [Passive Network Components](Passive-Network-Components)
+- [Electrical Sources](Electrical-Sources)
+- [Voltage-Source Converters](Voltage-Source-Converters)
+- [Bridge and PWM](Bridge-and-PWM)
+- [DC Converters and Wireless Power Transfer](DC-Converters-and-WPT)
 
 ## Advanced
 
-- [Small-Signal Stability Analysis](Small-Signal-Analysis)
+- [Architecture](Architecture)
+- [Plotting](Plotting)
+- [Online Stability Analysis](Online-Stability-Analysis)
+- [Extending PESLite](Extending-PESLite)
 - [C++ Export](Cpp-Export)
 - [Imperix Export](Imperix-Export)
-- [Extending PESLite](Extending-PESLite)
-- [Architecture](Architecture)
 
 ## Reference
 

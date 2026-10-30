@@ -4,7 +4,7 @@
 
 PESLite is an open-source, lightweight, multirate, and extensible power electronics simulator in
 Python. It is designed for time-domain studies of power-electronic converters and converter-based
-systems, combining switching and averaged models, digital control timing, event-driven operation
+systems, combining switching and averaged models, sampled control, event-driven operation
 and flexible numerical integration across multiple time scales.
 
 > This documentation describes the current development version on the `main` branch. For released
@@ -17,7 +17,7 @@ PESLite supports:
 - switching, PWM-period-averaged and ideal averaged bridge models;
 - grid-following and grid-forming control;
 - fixed-step, adaptive and multirate integration;
-- ADC/PWM timing, digital control, protection and energy accounting;
+- ADC and PWM periods, sampled control, protection and energy accounting;
 - events and continuation from saved states;
 - export as a standalone C++17 simulator.
 
@@ -56,17 +56,21 @@ See [Getting Started](Getting-Started) to create a case and inspect its results.
 - [Getting Started](Getting-Started)
 - [Project Workspace](Project-Workspace)
 - [Simulation Files](Simulation-Files)
-- [Converter and Bridge Models](Converter-and-Bridge-Models)
-- [Control and PWM Timing](Control-and-PWM-Timing)
+- [Events Timeline](Events-Timeline)
+- [Output and Results](Output-and-Results)
 - [Solvers](Solvers)
 - [Multirate Simulation](Multirate-Simulation)
-- [Events and Restart](Events-and-Restart)
-- [Output and Results](Output-and-Results)
-- [Small-Signal Stability Analysis](Small-Signal-Analysis)
+- [Passive Network Components](Passive-Network-Components)
+- [Electrical Sources](Electrical-Sources)
+- [Voltage-Source Converters](Voltage-Source-Converters)
+- [Bridge and PWM](Bridge-and-PWM)
+- [DC Converters and Wireless Power Transfer](DC-Converters-and-WPT)
+- [Architecture](Architecture)
+- [Plotting](Plotting)
+- [Online Stability Analysis](Online-Stability-Analysis)
+- [Extending PESLite](Extending-PESLite)
 - [C++ Export](Cpp-Export)
 - [Imperix ELF Export (Experimental)](Imperix-Export)
-- [Extending PESLite](Extending-PESLite)
-- [Architecture](Architecture)
 - [CLI Reference](CLI-Reference)
 - [Examples](Examples)
 - [FAQ](FAQ)
