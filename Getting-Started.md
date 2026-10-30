@@ -143,7 +143,7 @@ simulation:
 ```
 
 Names without a suffix are SI quantities and names ending in `_pu` are per-unit quantities; see
-[Units and per-unit values](Simulation-Files#units-and-per-unit-values).
+[SI and per-unit values](Simulation-Files#si-and-per-unit-values).
 
 ## Choose a bridge model
 
