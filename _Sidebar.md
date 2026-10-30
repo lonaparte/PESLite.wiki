@@ -10,9 +10,12 @@
 ## Simulation
 
 - [Events Timeline](Events-Timeline)
-- [Output and Results](Output-and-Results)
 - [Solvers](Solvers)
 - [Multirate Simulation](Multirate-Simulation)
+- [Output and Results](Output-and-Results)
+
+## Components
+
 - [Passive Network Components](Passive-Network-Components)
 - [Electrical Sources](Electrical-Sources)
 - [Voltage-Source Converters](Voltage-Source-Converters)
