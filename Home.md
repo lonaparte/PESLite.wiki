@@ -65,6 +65,7 @@ See [Getting Started](Getting-Started) to create a case and inspect its results.
 - [Bridge and PWM](Bridge-and-PWM)
 - [Voltage-Source Converters](Voltage-Source-Converters)
 - [DC converters and WPT](DC-Converters-and-WPT)
+- [Black-box Models](Black-Box-Models)
 - [Architecture](Architecture)
 - [Plotting](Plotting)
 - [Online Stability Analysis](Online-Stability-Analysis)

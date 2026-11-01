@@ -21,6 +21,7 @@
 - [Bridge and PWM](Bridge-and-PWM)
 - [Voltage-Source Converters](Voltage-Source-Converters)
 - [DC converters and WPT](DC-Converters-and-WPT)
+- [Black-box Models](Black-Box-Models)
 
 ## Advanced
 
