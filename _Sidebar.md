@@ -26,6 +26,7 @@
 ## Advanced
 
 - [Architecture](Architecture)
+- [Model Predictive Control](Model-Predictive-Control)
 - [Plotting](Plotting)
 - [Online Stability Analysis](Online-Stability-Analysis)
 - [Extending PESLite](Extending-PESLite)
