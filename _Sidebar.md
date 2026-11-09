@@ -19,6 +19,7 @@
 - [Passive Network Components](Passive-Network-Components)
 - [Electrical Sources](Electrical-Sources)
 - [Bridge and PWM](Bridge-and-PWM)
+- [Reference Signals](Reference-Signals)
 - [Voltage-Source Converters](Voltage-Source-Converters)
 - [DC converters and WPT](DC-Converters-and-WPT)
 - [Black-box Models](Black-Box-Models)
