@@ -6,6 +6,7 @@
 - [Getting Started](Getting-Started)
 - [Project Workspace](Project-Workspace)
 - [Simulation Files](Simulation-Files)
+- [Graphical Interface](Graphical-Interface)
 
 ## Simulation
 
@@ -16,7 +17,7 @@
 
 ## Components
 
-- [Passive Network Components](Passive-Network-Components)
+- [Passive Components](Passive-Components)
 - [Electrical Sources](Electrical-Sources)
 - [Bridge and PWM](Bridge-and-PWM)
 - [Reference Signals](Reference-Signals)

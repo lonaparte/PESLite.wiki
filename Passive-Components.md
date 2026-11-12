@@ -1,8 +1,8 @@
 <!-- Generated from PESLite/docs; do not edit this Wiki page directly. -->
 
-# Passive Network Components
+# Passive Components
 
-Passive network components are configured under `buses`, `branches` and `elements`.
+Passive components are configured under `buses`, `branches` and `elements`.
 
 ## Buses
 
