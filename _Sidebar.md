@@ -28,12 +28,13 @@
 ## Advanced
 
 - [Architecture](Architecture)
-- [Model Predictive Control](Model-Predictive-Control)
-- [Plotting](Plotting)
-- [Online Stability Analysis](Online-Stability-Analysis)
-- [Extending PESLite](Extending-PESLite)
 - [C++ Export](Cpp-Export)
 - [Imperix Export](Imperix-Export)
+- [Extending PESLite](Extending-PESLite)
+- [Model Predictive Control](Model-Predictive-Control)
+- [Online System Analysis](Online-System-Analysis)
+- [Offline System Analysis](Offline-System-Analysis)
+- [Plotting](Plotting)
 
 ## Reference
 
