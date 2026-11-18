@@ -33,7 +33,8 @@ meta: {}
 | Section | Contents | Reference |
 |---|---|---|
 | `base` | system power, voltage and frequency bases | [SI and per-unit values](#si-and-per-unit-values) |
-| `buses`, `branches`, `elements` | passive electrical network | [Passive Components](Passive-Components) |
+| `buses`, `branches`, common `elements` | passive electrical network | [Passive Components](Passive-Components) |
+| magnetic `elements` | magnetic components and imported magnetic models | [Magnetic Components](Magnetic-Components) |
 | `sources` | independent network sources | [Electrical Sources](Electrical-Sources) |
 | `units` with `type: vsc` | voltage-source converters | [Voltage-Source Converters](Voltage-Source-Converters) |
 | converter `bridge`, `pwm`, `ctrl`, `meas`, `protection` | bridge model and sampled control | [Bridge and PWM](Bridge-and-PWM) |

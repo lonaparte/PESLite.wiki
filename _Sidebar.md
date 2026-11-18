@@ -17,12 +17,13 @@
 
 ## Components
 
-- [Passive Components](Passive-Components)
 - [Electrical Sources](Electrical-Sources)
 - [Bridge and PWM](Bridge-and-PWM)
 - [Reference Signals](Reference-Signals)
 - [Voltage-Source Converters](Voltage-Source-Converters)
 - [DC converters and WPT](DC-Converters-and-WPT)
+- [Passive Components](Passive-Components)
+- [Magnetic Components](Magnetic-Components)
 - [Black-box Models](Black-Box-Models)
 
 ## Advanced
@@ -34,6 +35,8 @@
 - [Model Predictive Control](Model-Predictive-Control)
 - [Online System Analysis](Online-System-Analysis)
 - [Offline System Analysis](Offline-System-Analysis)
+- [Thermal Analysis](Thermal-Analysis)
+- [Multiphysics Analysis](Multiphysics-Analysis)
 - [Plotting](Plotting)
 
 ## Reference
