@@ -32,6 +32,7 @@
 - [C++ Export](Cpp-Export)
 - [Imperix Export](Imperix-Export)
 - [Extending PESLite](Extending-PESLite)
+- [Debugging](Debugging)
 - [Model Predictive Control](Model-Predictive-Control)
 - [Online System Analysis](Online-System-Analysis)
 - [Offline System Analysis](Offline-System-Analysis)
@@ -42,6 +43,7 @@
 ## Reference
 
 - [CLI Reference](CLI-Reference)
+- [List of Addons](List-of-Addons)
 - [Examples](Examples)
 - [FAQ](FAQ)
 
